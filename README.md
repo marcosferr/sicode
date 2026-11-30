@@ -22,15 +22,18 @@ No es un sitio oficial de la SESNA ni de la PDN, y no usa sus logotipos.
 
 ## Cómo responde a los criterios del Datatón
 
+Criterios de la base OCTAVA de la [convocatoria y bases del Datatón Anticorrupción 2026](https://dataton2026.plataformadigitalnacional.org/bases/).
+
 | Criterio | Dónde está |
 |---|---|
-| 1. Confidencialidad y protección de la identidad | [docs/confidencialidad.md](docs/confidencialidad.md): 12 medidas implementadas, modelo de amenazas y límites |
-| 2. Valor público | Bandeja priorizada por respaldo documental; hipótesis verificables por denuncia; fundamento orientativo de la LGRA y del CPF |
-| 3. Funcionalidad técnica | 48 pruebas automáticas; flujo completo probado contra la PDN real y contra Directus |
-| 4. Explotación de datos de la PDN | [docs/metodologia.md](docs/metodologia.md): cruce con S1, S2, S3 y S6; el S5 genera además un conjunto de datos abiertos nuevo |
+| 1. Confidencialidad y protección de la identidad de las personas denunciantes | [docs/confidencialidad.md](docs/confidencialidad.md): 12 medidas implementadas, modelo de amenazas y límites |
+| 2. Aportación de valor público en el combate a la corrupción | Bandeja priorizada por respaldo documental; hipótesis verificables por denuncia; fundamento orientativo de la LGRA y del CPF |
+| 3. Funcionalidad técnica y operativa | 48 pruebas automáticas; flujo completo probado contra la PDN real y contra Directus |
+| 4. Explotación y reutilización de datos disponibles en la PDN | [docs/metodologia.md](docs/metodologia.md): cruce con S1, S2, S3 y S6; el S5 genera además un conjunto de datos abiertos nuevo |
 | 5. Experiencia de usuario y accesibilidad | Lighthouse: accesibilidad 100 en las páginas auditadas; texto ampliable, alto contraste, lectura en voz, navegación por teclado |
 | 6. Creatividad e innovación | Aviso de riesgo de identificación en el relato; limpieza de evidencias en el navegador; protección de datos abiertos contra la resta |
-| 7 y 8. Presentación y documentación | Este archivo y la carpeta [docs/](docs/) |
+| 7. Calidad de la presentación y exposición | Presentación ejecutiva y video de la entrega |
+| 8. Calidad de la documentación | Este archivo y la carpeta [docs/](docs/) |
 
 ## Puesta en marcha
 
@@ -104,4 +107,4 @@ Las mismas piezas que el prototipo del S5: Next.js (App Router) con TypeScript, 
 
 ## Licencia
 
-Código: [Creative Commons Atribución-NoComercial 4.0](LICENSE), como piden las bases del Datatón. Los datos de la PDN y el catálogo de municipios del INEGI conservan la licencia de su fuente.
+Código: [Creative Commons Atribución-NoComercial 4.0](LICENSE), como pide la base SEXTA de la [convocatoria del Datatón](https://dataton2026.plataformadigitalnacional.org/bases/). Los datos de la PDN y el catálogo de municipios del INEGI conservan la licencia de su fuente.
