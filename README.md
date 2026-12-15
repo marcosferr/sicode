@@ -1,8 +1,26 @@
 # SICODE · Sistema Integral de Corroboración de Denuncias
 
+## English summary
+
+SICODE is an open-source add-on for the whistleblower reporting system (S5) of Mexico's National Digital Platform (PDN), the system where the public reports administrative misconduct and corruption. Its principle: **the more a report can be verified with public data, the less the authority needs to know who filed it.**
+
+- **Protects whistleblowers beyond the form.** It strips metadata from evidence files on the reporter's own device and warns, while the person types, when a sentence could identify them. It does not record IP addresses, stores only the day of submission (not the time) and contacts no third-party services. People follow up with a case number and a key, with no email or account.
+- **Corroborates reports with public data.** It extracts the people, companies and agencies named in a report and cross-checks them against PDN systems S1, S2, S3 and S6: asset declarations, officials involved in procurement, sanctions and public contracts. The authority receives sourced evidence and an explained priority level.
+- **No generative AI at runtime.** Extraction, warnings and prioritization are explicit, auditable rules, and report text never leaves the platform ([AI use statement](DECLARACION_IA.md)).
+- **Open data without re-identification.** Seven aggregated tables (CSV and JSON, with a Data Package descriptor) with small-count protection.
+- **12 confidentiality measures** with a threat model ([docs/confidencialidad.md](docs/confidencialidad.md)), and **48 automated tests**.
+
+**Result.** First place in the General Public category of the 2026 Anti-Corruption Datathon, the eighth edition, organized by Mexico's Executive Secretariat of the National Anti-Corruption System (SESNA), with Paraguay as guest country ([SESNA's announcement](https://x.com/SESNAOficial/status/2131155501127958973)). The author, Marcos Adrian Ferreira, presented SICODE at the award ceremony at INACIPE in Mexico City on 9 December 2026. He also held a technical exchange with the SESNA and PDN teams, with whom he remains in contact.
+
+This is an independent project, not an official SESNA or PDN site. The code is licensed CC BY-NC 4.0, as the Datathon rules require; as a winning project, its use and modification rights were granted to SESNA. The documentation below is in Spanish.
+
+---
+
 Complemento de código abierto para el **Sistema de denuncias públicas de faltas administrativas y hechos de corrupción (S5)** de la Plataforma Digital Nacional. Propuesta para el **Datatón Anticorrupción 2026**.
 
 > Entre más se puede comprobar una denuncia con datos públicos, menos necesita la autoridad saber quién la presentó.
+
+**Resultado:** 1.er lugar en la categoría Público en General del Datatón Anticorrupción 2026 ([anuncio de la SESNA](https://x.com/SESNAOficial/status/2131155501127958973)). El autor presentó SICODE en la ceremonia de premiación (INACIPE, Ciudad de México, 9 de diciembre de 2026). También mantuvo un intercambio técnico con los equipos de la SESNA y de la PDN.
 
 SICODE hace dos cosas que el prototipo del S5 todavía no hace:
 
@@ -107,4 +125,4 @@ Las mismas piezas que el prototipo del S5: Next.js (App Router) con TypeScript, 
 
 ## Licencia
 
-Código: [Creative Commons Atribución-NoComercial 4.0](LICENSE), como pide la base SEXTA de la [convocatoria del Datatón](https://dataton2026.plataformadigitalnacional.org/bases/). Los datos de la PDN y el catálogo de municipios del INEGI conservan la licencia de su fuente.
+Código: [Creative Commons Atribución-NoComercial 4.0](LICENSE), como pide la base SEXTA de la [convocatoria del Datatón](https://dataton2026.plataformadigitalnacional.org/bases/). Como proyecto ganador, se cedieron a la SESNA los derechos de uso y modificación. Los datos de la PDN y el catálogo de municipios del INEGI conservan la licencia de su fuente.
